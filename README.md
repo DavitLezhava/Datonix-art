@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **kubernetes**
 
-- 👨‍💻 All of my projects are available at [davitlezhava.ge](davitlezhava.ge)
+- 👨‍💻 All of my projects are available at [lezhava.dev](lezhava.dev)
 
 - 📫 How to reach me **davitlezhava1@gmail.com**
 
